@@ -2,10 +2,9 @@
 
 Repositori ini berisi kompilasi seluruh file pengerjaan tugas mata kuliah **Aplikasi Komputer** sebagai syarat pengumpulan Ujian Akhir Semester (UAS).
 
-## Identitas Mahasiswa
-- **Nama:** Halimah Sa'adatur Rahmah
-- **NIM:** 25030630034
-- **Mata Kuliah:** Aplikasi Komputer
+ **Nama:** Halimah Sa'adatur Rahmah
+ **NIM:** 25030630034
+ **Mata Kuliah:** Aplikasi Komputer
 
 ## Isi Repositori
 Berikut adalah daftar folder dan file yang tersedia di dalam repositori ini:
