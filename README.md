@@ -1,19 +1,18 @@
 # UASAplikasiKomputerHalimah25030630034
+
 Repositori ini berisi kompilasi seluruh file pengerjaan tugas mata kuliah **Aplikasi Komputer** sebagai syarat pengumpulan Ujian Akhir Semester (UAS).
 
- **Nama:** Halimah Sa'adatur Rahmah
- **NIM:** 25030630034
- **Mata Kuliah:** Aplikasi Komputer
- ## Struktur dan Isi File
+## Identitas Mahasiswa
+- **Nama:** Halimah Sa'adatur Rahmah
+- **NIM:** 25030630034
+- **Mata Kuliah:** Aplikasi Komputer
 
-Repositori ini terdiri dari dua arsip utama (`.zip`) dengan rincian sebagai berikut:
+## Isi Repositori
+Berikut adalah daftar folder dan file yang tersedia di dalam repositori ini:
 
-### 1. `Images 1.zip` (Dokumentasi Gambar Tugas 1 – 8)
-Berisi seluruh aset gambar pendukung dan grafik visualisasi **Tugas 2 hingga Tugas 8**. 
-
-### 2. `TugasAplikomHalimah25030630...zip` (File Utama & Laporan Tugas 2 – 8)
-Berisi kumpulan file kerja dan dokumen laporan lengkap untuk **Tugas 2 hingga Tugas 8**, yang masing-masing tersedia dalam format:
-* **Euler Math Toolbox (`.emt`):** File lembar kerja asli berisi perintah dan perhitungan matematis.
-* **Markdown (`.md`):** File dokumentasi teks terstruktur.
-* **LaTeX (`.tex`):** File kode sumber penulisan dokumen ilmiah/matematika.
-* **PDF (`.pdf`):** File laporan akhir siap baca yang telah dikompilasi.
+- **`EMT/`** — Berisi file pengerjaan tugas menggunakan Euler Math Toolbox (EMT).
+- **`Latex/`** — Berisi file sumber dokumen dalam format LaTeX.
+- **`Markdown/`** — Berisi file dokumen dalam format Markdown (`.md`).
+- **`PDF/`** — Berisi dokumen hasil akhir/ekspor tugas dalam format PDF.
+- **`Images 1.zip`** — Berisi arsip gambar dan aset pendukung yang digunakan dalam tugas.
+- **`README.md`** — Halaman penjelasan utama mengenai isi repositori ini.
